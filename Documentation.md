@@ -18,3 +18,4 @@ https://detectron2.readthedocs.io/en/latest/
 
 ### Nutrition data
 * Nutrition API: https://spoonacular.com/food-api
+* Documentation to understand API: https://rapidapi.com/spoonacular/api/recipe-food-nutrition
