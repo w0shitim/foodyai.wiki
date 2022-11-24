@@ -15,3 +15,6 @@ https://detectron2.readthedocs.io/en/latest/
 * https://towardsdatascience.com/mask-rcnn-implementation-on-a-custom-dataset-fd9a878123d4
 * Using Google Cloud Vertex AI: https://cloud.google.com/vertex-ai/docs/image-data/object-detection/create-dataset#select-an-import-file-from-cloud-storage
 * List of pertained model from Foodvisor: https://github.com/Foodvisor/pretrained-models.pytorch
+
+### Nutrition data
+* Nutrition API: https://spoonacular.com/food-api
